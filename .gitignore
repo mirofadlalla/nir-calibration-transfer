@@ -1,0 +1,6 @@
+data/
+outputs/
+synthetic_data/
+*.joblib
+*.xlsx
+*.csv
